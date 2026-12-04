@@ -73,10 +73,10 @@ GitHub Pages also works: Settings → Pages → deploy from branch.
 
 ## Author
 
-**Darliane Ribeiro Cunha, PhD**.
+**Darliane Ribeiro Cunha, PhD** ([ORCID 0000-0003-2548-1237](https://orcid.org/0000-0003-2548-1237)).
 Research: maritime decarbonisation, port sustainability analytics, SDG implementation.
 
-Related projects: [SDG Port Hub](https://sdgporthub.com) ·
+Related projects: [SDG Port Hub](https://sdg-port-hub-sable.vercel.app) ·
 [CO₂ Liquid Bulk Calculator](https://co2-liquid-bulk-calculator.vercel.app)
 
 ## Licence

@@ -5,7 +5,7 @@ title: "European Port Traffic Explorer: annual vessel arrivals by ship type and 
 authors:
   - family-names: "Cunha"
     given-names: "Darliane Ribeiro"
-    # orcid: "https://orcid.org/SEU-ORCID-AQUI"
+    orcid: "https://orcid.org/0000-0003-2548-1237"
 version: 1.0.0
 date-released: 2026-07-02
 url: "https://port-traffic-explorer.vercel.app/"
